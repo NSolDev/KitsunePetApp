@@ -1,0 +1,22 @@
+{
+  "idle": { "file": "spritesheets/idle.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 4, "frameDurationsMs": [1800, 1000, 700, 1300, 150, 100, 180, 1500], "loop": true },
+  "interaction": { "file": "spritesheets/interaction.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 7, "loop": false },
+  "sleep": { "file": "spritesheets/sleep.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 3, "loop": true, "loopStart": 4 },
+  "attention": { "file": "spritesheets/attention.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "drink": { "file": "spritesheets/drink.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "stretch": { "file": "spritesheets/stretch.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "eat": { "file": "spritesheets/eat.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "computer": { "file": "spritesheets/computer.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "think": { "file": "spritesheets/think.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "exercise": { "file": "spritesheets/exercise.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "gaming_break": { "file": "spritesheets/gaming_break.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "posture": { "file": "spritesheets/posture.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "eye_rest": { "file": "spritesheets/eye_rest.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "personal_care": { "file": "spritesheets/personal_care.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "supplement": { "file": "spritesheets/supplement.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "cleaning": { "file": "spritesheets/cleaning.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "work_study": { "file": "spritesheets/work_study.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "break": { "file": "spritesheets/break.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "hobby": { "file": "spritesheets/hobby.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false },
+  "encourage": { "file": "spritesheets/encourage.png", "frameWidth": 128, "frameHeight": 128, "frames": 8, "fps": 6, "loop": false }
+}
